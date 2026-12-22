@@ -156,7 +156,7 @@ The detailed instructions to reproduce the experiment are in the section "[Repro
 The simulation can be launched with the command `./gradlew runGossipGraphic` on a Unix terminal,
 or the one in the section "[Extremely quick-start](#extremely-quick-start-of-a-basic-experiment----bazfish-users-only)".
 Note that the optional `MAX_SEED` is a parameter used for batch experiments,
-which allows running the experiment with a fixed number of seeds, but it does not affect the graphical experiments.
+which allows running the experiment with a fixed number of seeds (seeds go from `0` to `MAX_SEED`; the default `31` gives the 32 seeds used in the paper), but it does not affect the graphical experiments.
 
 Once the simulation has started, the Alchemist GUI will open.
 After Alchemist finishes loading, you will see the initial setup:

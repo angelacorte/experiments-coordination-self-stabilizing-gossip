@@ -7,7 +7,7 @@ variables:
     "data/time-rep-gossip-sm"
   maxSeed: &maxSeed
     type: SystemEnvVariable
-    parameters: [ "MAX_SEED", 4 ]
+    parameters: [ "MAX_SEED", 31 ]
   seed: &seed
     min: 0
     max: *maxSeed
