@@ -1,3 +1,15 @@
+## [1.2.3](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/compare/1.2.2...1.2.3) (2026-12-22)
+
+### Bug Fixes
+
+* **ci:** update macos runner ([e3366c0](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/e3366c0e60e04116b69ee106e89bbe9cf646649b))
+* typo in readme ([0390016](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/03900162104835408d1b07496e103809837eadd7))
+* update max seed variable ([f5cc997](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/f5cc99747672542670a4806ab4aec8ef02275e4d))
+
+### General maintenance
+
+* add Apache License 2.0 ([be3f3f9](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/be3f3f9492c2e38891802cd4ead2f80724126f2d))
+
 ## [1.2.1](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/compare/v1.2.0...1.2.1) (2026-03-09)
 
 ### Dependency updates
