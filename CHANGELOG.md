@@ -1,3 +1,13 @@
+## [1.2.4](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/compare/1.2.3...1.2.4) (2026-12-22)
+
+### Bug Fixes
+
+* unify max seed parameter ([b0dc2c5](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/b0dc2c51d6efd9999b571b1ed47e872046e8c76f))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 1.2.3 [skip ci] ([f4978eb](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/commit/f4978eb5b7047b4af82b85906d9d1f45308cc05f))
+
 ## [1.2.3](https://github.com/angelacorte/experiments-coordination-self-stabilizing-gossip/compare/1.2.2...1.2.3) (2026-12-22)
 
 ### Bug Fixes
